@@ -1,4 +1,4 @@
-public class Vehicle{
+public class Vehicle implements Comparable<Vehicle>{
 	private String brand;
 	private int servicePriority;
 
@@ -9,8 +9,10 @@ public class Vehicle{
 		public String getBrand(){
 			return brand;
 }
-		public int servicePriority(){
+		public int getservicePriority(){
 			return servicePriority;
 }
-		public int compareTo(Vehicle other){}
+		public int compareTo(Vehicle other){
+			  return Integer.compare(this.servicePriority, other.servicePriority);
+	}
 }
